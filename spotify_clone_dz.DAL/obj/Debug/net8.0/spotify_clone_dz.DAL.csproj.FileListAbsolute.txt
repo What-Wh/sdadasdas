@@ -1,0 +1,14 @@
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\bin\Debug\net8.0\spotify_clone_dz.DAL.deps.json
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\bin\Debug\net8.0\spotify_clone_dz.DAL.runtimeconfig.json
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\bin\Debug\net8.0\spotify_clone_dz.DAL.dll
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\bin\Debug\net8.0\spotify_clone_dz.DAL.pdb
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.csproj.AssemblyReference.cache
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.AssemblyInfoInputs.cache
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.AssemblyInfo.cs
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.dll
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\refint\spotify_clone_dz.DAL.dll
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.pdb
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\spotify_clone_dz.DAL.genruntimeconfig.cache
+C:\Users\Власник\Desktop\APIHag\spotify_clone_dz\spotify_clone_dz.DAL\obj\Debug\net8.0\ref\spotify_clone_dz.DAL.dll
